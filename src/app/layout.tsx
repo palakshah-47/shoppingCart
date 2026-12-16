@@ -12,7 +12,7 @@ import ChatWidget from './components/chat/ChatWidget';
 
 const poppins = Poppins({
   subsets: ['latin'],
-  weight: ['400', '700'],
+  weight: ['400', '500', '600'],
 });
 
 export const metadata: Metadata = {
@@ -41,9 +41,14 @@ export default async function RootLayout({
           <CartProvider>
             <ChatProvider>
               <div className="flex flex-col min-h-screen min-w-[460px] md:min-w-[760px]">
+                <a
+                  href="#main-content"
+                  className="body-5 focus-ring sr-only z-50 rounded-lg bg-white px-3 py-2 focus:not-sr-only focus:absolute focus:left-2 focus:top-2">
+                  Skip to content
+                </a>
                 <PerformanceMonitor />
                 <NavBar />
-                <main>{children}</main>
+                <main id="main-content">{children}</main>
                 <Footer />
               </div>
               <ChatWidget />

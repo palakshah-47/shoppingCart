@@ -40,10 +40,7 @@ const ProductCardComponent: React.FC<ProductCardProps<any>> = ({
     <NullData title="No product data available" />
   ) : (
     <div
-      className="col-span-1 cursor-pointer border-[1.2px]
-     border-slate-200
-     bg-slate-50 rounded-sm p-1 transition 
-     hover:scale-105 text-center text-sm"
+      className="card-lift col-span-1 cursor-pointer rounded-xl border border-slate-200 bg-slate-50 p-2 text-center text-sm hover:border-slate-300 hover:shadow-md"
     // onClick={() => router.push(`products/${data.id}`)}
     >
       <div className="flex flex-col items-center w-full gap-1">
@@ -59,7 +56,7 @@ const ProductCardComponent: React.FC<ProductCardProps<any>> = ({
                   : null
             }
             alt={data?.title}
-            className="object-contain"
+            className="object-contain transition-transform duration-500 ease-weighted"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             loading={priority ? 'eager' : 'lazy'}
             priority={priority}
@@ -67,7 +64,7 @@ const ProductCardComponent: React.FC<ProductCardProps<any>> = ({
         </div>
 
         {data?.brand && (
-          <div className="mt-4 font-bold">
+          <div className="mt-4 body-4">
             {truncateText(data?.brand)}
           </div>
         )}

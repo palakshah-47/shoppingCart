@@ -13,6 +13,7 @@ export const FooterList: React.FC<FooterListProps> = ({ children }) => {
     flex
     flex-col
     gap-2
+    [&_a]:w-fit [&_a]:transition-opacity [&_a]:duration-300 [&_a]:ease-weighted hover:[&_a]:opacity-70 [&_a]:focus-visible:ring-2 [&_a]:rounded
     "
     >
       {children}

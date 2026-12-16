@@ -17,6 +17,9 @@ const config: Config = {
       backgroundColor: {
         footer: '#D1E2EB',
       },
+      transitionTimingFunction: {
+        weighted: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
       screens: { sm: { max: '460px' } },
       fontFamily: {
         lato: 'Lato',

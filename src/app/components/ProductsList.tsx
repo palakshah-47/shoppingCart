@@ -8,6 +8,7 @@ import InfiniteScrollTrigger from './InfiniteScrollTrigger';
 import { Product } from './products/types';
 import Link from 'next/link';
 import ProductCard from './products/ProductCard';
+import Reveal from './motion/Reveal';
 import SkeletonCard from './ui/SkeletonCard';
 
 export default function ProductsList({
@@ -112,8 +113,11 @@ export default function ProductsList({
         <Link
           href={`/products/${product.id}`}
           key={product.id}
-          scroll={true}>
-          <ProductCard data={product} />
+          scroll={true}
+          className="focus-ring block rounded-xl">
+          <Reveal>
+            <ProductCard data={product} />
+          </Reveal>
         </Link>
       ))}
 

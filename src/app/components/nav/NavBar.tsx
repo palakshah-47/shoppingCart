@@ -18,13 +18,13 @@ const redressed = Redressed({
 const NavBar = async () => {
   const currentUser = await getCurrentUser();
   return (
-    <div className="sticky top-0 w-full bg-slate-200 z-30 shadow-sm pl-2 pr-2">
-      <div className="py-4 border-b-[1px]">
+    <header className="sticky top-2 z-30 mx-auto w-[calc(100%-16px)] max-w-[1920px] rounded-2xl border border-slate-300/60 bg-slate-200/70 px-2 backdrop-blur-md transition-[transform,opacity] duration-500 ease-weighted">
+      <div className="py-3">
         <Container>
           <div className="md:flex items-center md:gap-8 grid grid-cols-6 sm:grid justify-between gap-2 sm:grid-cols-5 sm:gap-1">
             <Link
               href="/"
-              className={`${redressed.className} font-bold flex sm:col-span-1`}>
+              className={`${redressed.className} focus-ring press rounded-lg flex sm:col-span-1`}>
               <img
                 className="md:w-7 md:h-7 w-5 h-5"
                 src={logo.src}
@@ -50,7 +50,7 @@ const NavBar = async () => {
           </Suspense>
         </Container>
       </div>
-    </div>
+    </header>
   );
 };
 
