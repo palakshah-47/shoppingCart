@@ -40,6 +40,8 @@ const Categories = () => {
       <Container>
         <div className="hidden sm:flex sm:flex-col justify-start">
           <button
+            type="button"
+            aria-label="Toggle category menu"
             className="bg-gray-200 rounded-md pt-2 ml-[-20px] w-10"
             onClick={() => {
               const menu =

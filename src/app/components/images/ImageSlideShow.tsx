@@ -53,8 +53,8 @@ export const ImageSlideShow = () => {
             fill
             priority={index === 0} // Only prioritize the first image
             loading={index === 0 ? 'eager' : 'lazy'}
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            className={`${isCurrentImage ? clsx('image-class', 'active', 'main-image') : clsx('image-class', 'main-image')}`}
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className={`${isCurrentImage ? clsx('image-class', 'active', 'main-image', 'object-cover', 'object-top') : clsx('image-class', 'main-image', 'object-cover', 'object-top')}`}
             onLoad={() => {
               // Mark image as loaded
               setLoadedImages(prev => Array.from(new Set([...prev, index])));

@@ -17,7 +17,8 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: 'Online Shopping App - Fingerhut',
-  description: 'Amazing e-shopping at your fingertips',
+  description:
+    'Fingerhut online store: shop fashion, home, electronics and more with fast checkout and AI-powered search.',
 };
 
 export default async function RootLayout({

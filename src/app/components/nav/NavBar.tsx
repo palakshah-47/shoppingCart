@@ -1,5 +1,6 @@
 export const revalidate = 0;
 import Link from 'next/link';
+import Image from 'next/image';
 import Container from '../Container';
 import logo from '../../assets/images/Logo.png';
 import { Redressed } from 'next/font/google';
@@ -25,9 +26,9 @@ const NavBar = async () => {
             <Link
               href="/"
               className={`${redressed.className} focus-ring press rounded-lg flex sm:col-span-1`}>
-              <img
-                className="md:w-7 md:h-7 w-5 h-5"
-                src={logo.src}
+              <Image
+                className="md:w-7 md:h-7 w-5 h-5 object-contain"
+                src={logo}
                 alt="eshopLogo"
               />
               fingerhut
